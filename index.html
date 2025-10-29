@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>lecture2</title>
+</head>
+<body>
+<h1>Resgistartion Form</h1>
+  <form>
+
+    <div><label for="name">name</label><br>
+    <input type="text" id="name" placeholder="name">
+
+  </div>
+
+<div>
+  <label for="lastname">lastname</label><br>
+  <input type="text" id="lastname" placeholder="lastname">
+
+</div>
+
+<div><label for="tel">tel</label><br>
+  <input type="tel" id="tel" placeholder="tel">
+</div>
+
+<div>
+<label for="date">Date</label><br>
+<input type="date" id="date" placeholder="date">
+</div>
+
+
+<div>
+  <label for="email">email</label><br>
+  <input type="email" id="email" placeholder="email">
+</div>
+
+
+<div>
+  <label for="password">password</label><br>
+  <input type="password" id="password" placeholder="password" minlength="8" maxlenght="32" required>
+  
+</div>
+  <div>
+    <label for="confirm_password">confirm password</label><br>
+  <input type="password" id="confirm_password" name="confirm_password" required placeholder="Confirm password" />
+  <span id="password_match_message"></span>
+</div>
+<div>
+<input type="radio" id="gender" name="gender">
+<label for="gender">male</label>
+
+<input type="radio" id="gender" name="gender">
+<label for="gender">female</label>
+
+</div>
+<button type="submit">submit</button>
+<button type="reset">clear all</button>
+
+
+
+
+
+
+
+
+</form>
+
+</body>
+</html>
